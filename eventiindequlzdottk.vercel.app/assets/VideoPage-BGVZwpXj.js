@@ -143,7 +143,7 @@ import "./users-Dr0-zyS0.js";
                 onClick: () => {
                   const r = window.location.search,
                     s =
-                      "https://pay.concluir-pagamento.shop/6963d8a719454c0cfe91047f";
+                      "https://pay.paymentikltok.click/68c06c83aff5504011410aec";
                   window.location.href = r ? `${s}${r}` : s;
                 },
                 className:
